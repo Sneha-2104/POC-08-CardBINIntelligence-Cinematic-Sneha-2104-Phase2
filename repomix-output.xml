@@ -1,0 +1,1978 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+architecture/
+  .gitkeep
+backend/
+  data/
+    bin_data.csv
+  .gitkeep
+  Dockerfile
+  download_ev_dataset.py
+  fetch_data.py
+  generate_data.py
+  global_count.py
+  main.py
+  requirements.txt
+frontend/
+  app/
+    favicon.ico
+    globals.css
+    layout.tsx
+    page.tsx
+  public/
+    file.svg
+    globe.svg
+    next.svg
+    vercel.svg
+    window.svg
+  .gitignore
+  AGENTS.md
+  CLAUDE.md
+  Dockerfile
+  eslint.config.mjs
+  next.config.ts
+  package.json
+  postcss.config.mjs
+  README.md
+  tsconfig.json
+screenshots/
+  .gitkeep
+  Screenshot 2026-07-11 113630.png
+  Screenshot 2026-07-11 113710.png
+  Screenshot 2026-07-11 113724.png
+  Screenshot 2026-07-11 113738.png
+  Screenshot 2026-07-11 113755.png
+  Screenshot 2026-07-11 113812.png
+  Screenshot 2026-07-11 113824.png
+  Screenshot 2026-07-11 113848.png
+AI_USAGE_SUMMARY.md
+ARCHITECTURE.md
+demo.mp4
+docker-compose.yml
+main.py
+UAT_CHECKLIST.md
+VAR_REPORT.md
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="architecture/.gitkeep">
+
+</file>
+
+<file path="backend/data/bin_data.csv">
+bin_id,bin,issuer,card_type,country,is_commercial,is_prepaid,decline_rate,avg_transaction,top_decline_reason
+1,414700,Chase,Mastercard,AU,True,False,0.094,338.53,Card blocked
+2,414701,Chase,Mastercard,MX,False,False,0.025,326.6,Merchant restricted
+3,414702,Chase,Visa,MX,False,True,0.07,385.49,Invalid CVV
+4,414703,Chase,Visa,IN,True,True,0.031,107.52,Invalid card number
+5,414704,Chase,Discover,MX,True,True,0.134,40.46,Transaction limit exceeded
+6,414720,Chase,Visa,FR,False,True,0.025,429.18,Card not activated
+7,414721,Chase,Mastercard,AU,False,True,0.141,294.46,Merchant restricted
+8,414722,Chase,Mastercard,US,False,False,0.016,407.97,Transaction limit exceeded
+9,414723,Chase,Visa,DE,False,False,0.082,492.11,Card expired
+10,414724,Chase,Discover,FR,True,True,0.108,24.05,Invalid CVV
+11,414740,Chase,Discover,IN,False,False,0.048,159.77,Card blocked
+12,414741,Chase,Visa,US,True,True,0.108,371.51,Insufficient funds
+13,414742,Chase,Amex,AU,False,False,0.02,366.9,Card expired
+14,414743,Chase,Discover,UK,False,False,0.068,331.99,Card not activated
+15,414744,Chase,Discover,CA,True,False,0.093,457.87,Card not activated
+16,414760,Chase,Mastercard,DE,True,True,0.137,193.43,Insufficient funds
+17,414761,Chase,Visa,BR,False,False,0.018,58.63,Transaction limit exceeded
+18,414762,Chase,Amex,UK,False,True,0.075,250.86,Card expired
+19,414763,Chase,Discover,DE,True,True,0.103,389.15,Card blocked
+20,414764,Chase,Discover,US,True,True,0.054,479.5,Suspected fraud
+21,410000,Bank of America,Visa,BR,False,True,0.149,271.28,Transaction limit exceeded
+22,410001,Bank of America,Amex,AU,True,False,0.098,329.57,Insufficient funds
+23,410002,Bank of America,Visa,IN,False,False,0.142,162.73,Invalid card number
+24,410003,Bank of America,Discover,MX,True,True,0.1,90.31,Card not activated
+25,410004,Bank of America,Visa,US,False,True,0.059,441.23,Invalid CVV
+26,410020,Bank of America,Mastercard,FR,False,False,0.086,181.54,Card not activated
+27,410021,Bank of America,Visa,UK,False,True,0.145,320.26,Card not activated
+28,410022,Bank of America,Visa,CA,True,False,0.138,189.14,Card not activated
+29,410023,Bank of America,Visa,JP,True,True,0.035,492.51,Insufficient funds
+30,410024,Bank of America,Mastercard,BR,True,False,0.138,36.8,Invalid CVV
+31,410040,Bank of America,Discover,AU,True,True,0.037,302.57,Card not activated
+32,410041,Bank of America,Visa,DE,True,True,0.125,362.39,Invalid CVV
+33,410042,Bank of America,Mastercard,IN,False,False,0.043,438.93,Invalid card number
+34,410043,Bank of America,Mastercard,IN,False,False,0.092,215.62,Invalid card number
+35,410044,Bank of America,Amex,UK,True,True,0.115,442.65,Invalid card number
+36,410060,Bank of America,Amex,IN,True,True,0.072,64.45,Invalid card number
+37,410061,Bank of America,Mastercard,BR,True,True,0.047,210.21,Invalid card number
+38,410062,Bank of America,Amex,FR,False,False,0.02,452.92,Merchant restricted
+39,410063,Bank of America,Amex,CA,False,False,0.033,291.97,Card blocked
+40,410064,Bank of America,Visa,DE,False,False,0.04,180.35,Card expired
+41,411800,Wells Fargo,Discover,MX,True,True,0.025,36.64,Suspected fraud
+42,411801,Wells Fargo,Discover,MX,True,True,0.053,348.88,Transaction limit exceeded
+43,411802,Wells Fargo,Discover,CA,True,True,0.043,248.97,Transaction limit exceeded
+44,411803,Wells Fargo,Mastercard,DE,True,False,0.101,207.66,Invalid card number
+45,411804,Wells Fargo,Discover,CA,True,False,0.149,400.82,Merchant restricted
+46,411820,Wells Fargo,Amex,AU,True,True,0.113,15.11,Card expired
+47,411821,Wells Fargo,Amex,BR,False,True,0.067,184.24,Suspected fraud
+48,411822,Wells Fargo,Discover,DE,False,False,0.149,392.44,Card expired
+49,411823,Wells Fargo,Mastercard,AU,True,False,0.122,278.13,Merchant restricted
+50,411824,Wells Fargo,Amex,IN,True,True,0.138,472.4,Card blocked
+51,411840,Wells Fargo,Discover,US,True,False,0.015,411.43,Merchant restricted
+52,411841,Wells Fargo,Amex,MX,False,False,0.085,224.85,Suspected fraud
+53,411842,Wells Fargo,Amex,BR,True,True,0.044,257.76,Card not activated
+54,411843,Wells Fargo,Mastercard,BR,False,True,0.019,374.91,Suspected fraud
+55,411844,Wells Fargo,Visa,DE,False,False,0.124,411.82,Card not activated
+56,411860,Wells Fargo,Amex,US,False,True,0.139,107.35,Insufficient funds
+57,411861,Wells Fargo,Mastercard,BR,True,False,0.026,314.57,Transaction limit exceeded
+58,411862,Wells Fargo,Mastercard,MX,False,False,0.101,23.76,Transaction limit exceeded
+59,411863,Wells Fargo,Discover,IN,False,True,0.018,79.37,Transaction limit exceeded
+60,411864,Wells Fargo,Discover,IN,False,True,0.139,149.66,Suspected fraud
+61,412800,Citibank,Amex,UK,True,False,0.098,49.47,Merchant restricted
+62,412801,Citibank,Amex,JP,True,True,0.069,85.18,Suspected fraud
+63,412802,Citibank,Discover,JP,False,False,0.064,261.55,Transaction limit exceeded
+64,412803,Citibank,Discover,UK,True,False,0.043,352.46,Invalid card number
+65,412804,Citibank,Visa,UK,True,False,0.085,264.02,Insufficient funds
+66,412820,Citibank,Mastercard,AU,False,False,0.039,361.95,Insufficient funds
+67,412821,Citibank,Mastercard,AU,False,True,0.057,335.32,Insufficient funds
+68,412822,Citibank,Visa,AU,False,True,0.11,238.24,Transaction limit exceeded
+69,412823,Citibank,Mastercard,BR,False,True,0.022,46.17,Invalid CVV
+70,412824,Citibank,Discover,FR,False,False,0.063,152.11,Invalid card number
+71,412840,Citibank,Mastercard,AU,True,False,0.032,292.77,Merchant restricted
+72,412841,Citibank,Discover,UK,True,True,0.094,428.64,Invalid CVV
+73,412842,Citibank,Mastercard,JP,False,False,0.031,395.07,Card expired
+74,412843,Citibank,Visa,MX,False,True,0.137,77.68,Card blocked
+75,412844,Citibank,Amex,UK,True,True,0.041,244.68,Merchant restricted
+76,412860,Citibank,Amex,IN,True,True,0.041,331.96,Card blocked
+77,412861,Citibank,Mastercard,FR,True,False,0.098,75.93,Transaction limit exceeded
+78,412862,Citibank,Amex,AU,True,True,0.075,451.73,Card expired
+79,412863,Citibank,Discover,US,False,False,0.094,199.93,Card not activated
+80,412864,Citibank,Visa,UK,True,False,0.098,185.43,Transaction limit exceeded
+81,414000,Capital One,Amex,MX,True,False,0.147,122.98,Suspected fraud
+82,414001,Capital One,Visa,US,True,False,0.079,411.37,Insufficient funds
+83,414002,Capital One,Discover,IN,True,False,0.05,188.74,Transaction limit exceeded
+84,414003,Capital One,Mastercard,IN,False,True,0.133,320.94,Card expired
+85,414004,Capital One,Mastercard,US,True,True,0.043,67.63,Transaction limit exceeded
+86,414020,Capital One,Mastercard,US,False,True,0.114,244.19,Insufficient funds
+87,414021,Capital One,Amex,UK,True,False,0.032,396.32,Card blocked
+88,414022,Capital One,Discover,MX,False,False,0.102,76.23,Card blocked
+89,414023,Capital One,Mastercard,MX,True,False,0.137,329.48,Suspected fraud
+90,414024,Capital One,Mastercard,UK,False,False,0.148,192.49,Invalid CVV
+91,414040,Capital One,Visa,FR,True,True,0.127,249.81,Card expired
+92,414041,Capital One,Mastercard,DE,False,False,0.029,82.36,Invalid card number
+93,414042,Capital One,Mastercard,JP,False,False,0.012,194.26,Invalid card number
+94,414043,Capital One,Mastercard,DE,False,False,0.109,475.27,Transaction limit exceeded
+95,414044,Capital One,Discover,AU,True,False,0.092,238.61,Card expired
+96,414060,Capital One,Mastercard,FR,False,False,0.054,36.99,Invalid CVV
+97,414061,Capital One,Visa,AU,False,False,0.121,127.84,Invalid card number
+98,414062,Capital One,Discover,DE,False,True,0.129,398.12,Insufficient funds
+99,414063,Capital One,Mastercard,AU,False,True,0.061,409.07,Merchant restricted
+100,414064,Capital One,Visa,UK,False,True,0.012,446.2,Transaction limit exceeded
+101,340000,American Express,Mastercard,DE,False,True,0.103,103.66,Invalid CVV
+102,340001,American Express,Discover,JP,False,True,0.013,34.72,Invalid card number
+103,340002,American Express,Mastercard,IN,True,False,0.128,478.04,Suspected fraud
+104,340003,American Express,Discover,UK,True,False,0.033,447.46,Suspected fraud
+105,340004,American Express,Discover,BR,True,False,0.107,481.01,Invalid card number
+106,370000,American Express,Discover,CA,True,False,0.133,466.18,Merchant restricted
+107,370001,American Express,Discover,UK,False,True,0.123,408.0,Merchant restricted
+108,370002,American Express,Discover,CA,False,True,0.138,72.25,Suspected fraud
+109,370003,American Express,Amex,JP,False,False,0.075,207.06,Suspected fraud
+110,370004,American Express,Visa,UK,True,False,0.044,401.67,Suspected fraud
+111,378000,American Express,Visa,BR,True,True,0.13,107.34,Card not activated
+112,378001,American Express,Mastercard,IN,False,False,0.019,93.03,Invalid card number
+113,378002,American Express,Amex,US,False,True,0.139,477.8,Invalid CVV
+114,378003,American Express,Mastercard,DE,True,True,0.057,293.76,Card blocked
+115,378004,American Express,Discover,IN,True,False,0.057,56.55,Insufficient funds
+116,601100,Discover,Amex,CA,False,True,0.087,172.42,Card expired
+117,601101,Discover,Amex,UK,False,False,0.04,386.94,Invalid card number
+118,601102,Discover,Visa,BR,True,False,0.123,40.3,Transaction limit exceeded
+119,601103,Discover,Mastercard,US,True,False,0.064,117.45,Merchant restricted
+120,601104,Discover,Mastercard,FR,False,False,0.145,224.28,Invalid CVV
+121,601120,Discover,Amex,AU,False,False,0.037,423.06,Card blocked
+122,601121,Discover,Visa,FR,True,True,0.066,170.14,Invalid card number
+123,601122,Discover,Visa,AU,False,True,0.037,464.28,Suspected fraud
+124,601123,Discover,Mastercard,AU,False,True,0.135,253.25,Card blocked
+125,601124,Discover,Visa,MX,True,False,0.016,107.79,Card expired
+126,601140,Discover,Amex,AU,False,True,0.122,65.65,Merchant restricted
+127,601141,Discover,Mastercard,BR,False,False,0.046,19.16,Card expired
+128,601142,Discover,Amex,MX,False,True,0.021,83.83,Merchant restricted
+129,601143,Discover,Mastercard,BR,False,True,0.145,42.18,Insufficient funds
+130,601144,Discover,Amex,CA,False,True,0.122,455.62,Invalid CVV
+131,440000,Visa,Discover,US,False,False,0.065,55.62,Card blocked
+132,440001,Visa,Mastercard,CA,False,False,0.125,487.03,Card not activated
+133,440002,Visa,Visa,FR,True,True,0.067,334.71,Card expired
+134,440003,Visa,Mastercard,UK,False,True,0.067,113.41,Insufficient funds
+135,440004,Visa,Discover,MX,True,True,0.08,274.46,Suspected fraud
+136,450000,Visa,Amex,UK,True,True,0.041,132.32,Suspected fraud
+137,450001,Visa,Amex,UK,True,True,0.111,65.93,Invalid card number
+138,450002,Visa,Mastercard,JP,False,True,0.102,261.81,Card not activated
+139,450003,Visa,Visa,US,False,False,0.14,483.05,Merchant restricted
+140,450004,Visa,Visa,FR,True,True,0.142,64.99,Invalid CVV
+141,460000,Visa,Amex,IN,True,True,0.058,182.16,Card blocked
+142,460001,Visa,Discover,IN,False,False,0.072,19.83,Insufficient funds
+143,460002,Visa,Visa,CA,True,False,0.045,499.82,Invalid CVV
+144,460003,Visa,Visa,US,False,True,0.06,49.74,Suspected fraud
+145,460004,Visa,Visa,MX,False,True,0.066,454.31,Suspected fraud
+146,470000,Visa,Amex,AU,True,True,0.045,469.12,Card expired
+147,470001,Visa,Mastercard,IN,True,False,0.03,197.73,Merchant restricted
+148,470002,Visa,Discover,AU,True,False,0.069,242.06,Invalid card number
+149,470003,Visa,Visa,US,False,False,0.038,82.96,Merchant restricted
+150,470004,Visa,Amex,UK,False,True,0.031,399.75,Invalid CVV
+151,510000,Mastercard,Visa,US,True,False,0.051,331.42,Card not activated
+152,510001,Mastercard,Mastercard,JP,False,False,0.065,266.5,Invalid CVV
+153,510002,Mastercard,Discover,US,False,True,0.11,168.49,Card blocked
+154,510003,Mastercard,Visa,JP,False,True,0.078,93.92,Suspected fraud
+155,510004,Mastercard,Visa,JP,True,False,0.049,161.01,Merchant restricted
+156,520000,Mastercard,Amex,FR,True,True,0.037,114.97,Merchant restricted
+157,520001,Mastercard,Discover,IN,True,False,0.088,72.4,Suspected fraud
+158,520002,Mastercard,Visa,BR,False,False,0.098,311.5,Invalid card number
+159,520003,Mastercard,Visa,AU,True,False,0.122,447.8,Card not activated
+160,520004,Mastercard,Visa,BR,False,True,0.042,439.06,Card expired
+161,530000,Mastercard,Visa,US,True,False,0.043,308.85,Transaction limit exceeded
+162,530001,Mastercard,Visa,IN,True,True,0.019,64.55,Card blocked
+163,530002,Mastercard,Mastercard,UK,False,False,0.024,267.5,Insufficient funds
+164,530003,Mastercard,Discover,CA,True,False,0.016,280.66,Transaction limit exceeded
+165,530004,Mastercard,Visa,BR,False,False,0.136,342.44,Card blocked
+166,540000,Mastercard,Visa,UK,True,True,0.06,276.93,Invalid CVV
+167,540001,Mastercard,Mastercard,US,False,False,0.072,318.88,Invalid card number
+168,540002,Mastercard,Amex,MX,False,False,0.012,372.68,Suspected fraud
+169,540003,Mastercard,Visa,BR,True,True,0.058,472.05,Card blocked
+170,540004,Mastercard,Visa,MX,False,False,0.053,73.79,Card not activated
+171,413000,HSBC,Discover,DE,False,False,0.057,99.7,Invalid CVV
+172,413001,HSBC,Mastercard,JP,False,True,0.108,491.7,Suspected fraud
+173,413002,HSBC,Discover,BR,True,False,0.123,125.73,Invalid card number
+174,413003,HSBC,Mastercard,BR,True,True,0.033,89.83,Insufficient funds
+175,413004,HSBC,Mastercard,FR,True,False,0.026,448.81,Suspected fraud
+176,413020,HSBC,Visa,BR,False,False,0.111,289.84,Insufficient funds
+177,413021,HSBC,Mastercard,BR,False,False,0.089,328.97,Invalid CVV
+178,413022,HSBC,Discover,JP,False,False,0.11,399.09,Card blocked
+179,413023,HSBC,Discover,FR,False,True,0.147,432.75,Invalid CVV
+180,413024,HSBC,Amex,MX,True,False,0.104,23.51,Card not activated
+181,413040,HSBC,Mastercard,US,True,True,0.094,337.01,Insufficient funds
+182,413041,HSBC,Amex,BR,True,True,0.085,453.28,Invalid card number
+183,413042,HSBC,Mastercard,BR,False,True,0.091,66.19,Invalid CVV
+184,413043,HSBC,Discover,CA,False,False,0.149,388.6,Merchant restricted
+185,413044,HSBC,Discover,BR,False,True,0.133,57.57,Invalid card number
+</file>
+
+<file path="backend/.gitkeep">
+
+</file>
+
+<file path="backend/Dockerfile">
+# Place this file at: backend/Dockerfile
+
+FROM python:3.11-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1
+
+WORKDIR /app
+
+# Copy requirements first for better layer caching
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy the rest of the backend code (including data/bin_data.csv)
+COPY . .
+
+EXPOSE 8000
+
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
+</file>
+
+<file path="backend/download_ev_dataset.py">
+import os
+import time
+import requests
+import json
+import pandas as pd
+from dotenv import load_dotenv
+from datetime import datetime
+
+# ─────────────────────────────
+# Load API key
+# ─────────────────────────────
+load_dotenv()
+API_KEY = os.getenv("OCM_API_KEY")
+
+if not API_KEY:
+    print("❌ API key not found in .env")
+    exit()
+
+BASE_URL = "https://api.openchargemap.io/v3"
+
+os.makedirs("data", exist_ok=True)
+
+# ─────────────────────────────
+# Get country list
+# ─────────────────────────────
+def get_countries():
+    res = requests.get(f"{BASE_URL}/referencedata/?key={API_KEY}")
+    return res.json().get("Countries", [])
+
+# ─────────────────────────────
+# Fetch country data
+# ─────────────────────────────
+def fetch_country_data(iso):
+    params = {
+        "output": "json",
+        "countrycode": iso,
+        "maxresults": 100000,   # keeping your version
+        "compact": True,
+        "verbose": False,
+        "key": API_KEY
+    }
+
+    try:
+        res = requests.get(f"{BASE_URL}/poi/", params=params, timeout=60)
+        if res.status_code != 200:
+            return []
+        return res.json()
+    except:
+        return []
+
+# ─────────────────────────────
+# MAIN
+# ─────────────────────────────
+def main():
+    countries = get_countries()
+    all_data = []
+
+    print(f"🌍 Fetching {len(countries)} regions...\n")
+
+    for i, c in enumerate(countries):
+        name = c.get("Title")
+        iso = c.get("ISOCode")
+
+        print(f"{i+1}. Fetching {name} ({iso})...")
+
+        data = fetch_country_data(iso)
+        print(f"   → {len(data)} records")
+
+        all_data.extend(data)
+
+        time.sleep(0.5)
+
+    # ─────────────────────────────
+    # SAVE JSON
+    # ─────────────────────────────
+    print("\n💾 Saving JSON...")
+    with open("data/all_stations.json", "w", encoding="utf-8") as f:
+        json.dump(all_data, f)
+
+    print(" JSON saved")
+
+    # ─────────────────────────────
+    # SHOW TOTAL
+    # ─────────────────────────────
+    print(f"\n Total records downloaded: {len(all_data)}")
+
+    # ─────────────────────────────
+    # CONVERT TO EXCEL
+    # ─────────────────────────────
+    print("📊 Converting to Excel...")
+
+    rows = []
+    for s in all_data:
+        addr = s.get("AddressInfo", {})
+
+        rows.append({
+            "ID": s.get("ID"),
+            "Title": addr.get("Title"),
+            "CountryID": addr.get("CountryID"),
+            "Latitude": addr.get("Latitude"),
+            "Longitude": addr.get("Longitude"),
+            "OperatorID": s.get("OperatorID"),
+            "UsageTypeID": s.get("UsageTypeID")
+        })
+
+    df = pd.DataFrame(rows)
+
+    # 🔥 Save latest (overwrite)
+    latest_file = "data/ev_stations.xlsx"
+    df.to_excel(latest_file, index=False)
+
+    print(f"Excel saved → {latest_file}")
+
+    # 🔥 Save snapshot (NEW ADDITION)
+    today = datetime.now().strftime("%Y-%m-%d")
+    snapshot_file = f"data/ev_stations_{today}.xlsx"
+    df.to_excel(snapshot_file, index=False)
+
+    print(f"Snapshot saved → {snapshot_file}")
+
+    print(" DONE")
+
+# ─────────────────────────────
+# RUN
+# ─────────────────────────────
+if __name__ == "__main__":
+    main()
+</file>
+
+<file path="backend/fetch_data.py">
+import requests
+import json
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
+
+API_KEY = os.getenv("OCM_API_KEY")
+
+if not API_KEY:
+    print("ERROR: API key not found! Check your .env file")
+    exit()
+
+print(f"API Key loaded: ✓")
+
+url = "https://api.openchargemap.io/v3/poi/"
+params = {
+    "output": "json",
+    "maxresults": 5000,
+    "compact": True,
+    "verbose": False,
+    "key": API_KEY,
+    "countrycode": "US"
+}
+
+print("Fetching US EV stations...")
+response = requests.get(url, params=params)
+
+print(f"Status code: {response.status_code}")
+
+if response.status_code != 200:
+    print(f"ERROR: {response.text[:200]}")
+    exit()
+
+data = response.json()
+
+os.makedirs("data", exist_ok=True)
+
+with open("data/us_stations.json", "w") as f:
+    json.dump(data, f, indent=2)
+
+print(f"Done! Saved {len(data)} US stations")
+</file>
+
+<file path="backend/generate_data.py">
+import pandas as pd
+import random
+import os
+
+# Create data folder inside backend
+os.makedirs("data", exist_ok=True)
+
+def generate_bin_data():
+    issuers = {
+        "Chase": [414700, 414720, 414740, 414760],
+        "Bank of America": [410000, 410020, 410040, 410060],
+        "Wells Fargo": [411800, 411820, 411840, 411860],
+        "Citibank": [412800, 412820, 412840, 412860],
+        "Capital One": [414000, 414020, 414040, 414060],
+        "American Express": [340000, 370000, 378000],
+        "Discover": [601100, 601120, 601140],
+        "Visa": [440000, 450000, 460000, 470000],
+        "Mastercard": [510000, 520000, 530000, 540000],
+        "HSBC": [413000, 413020, 413040]
+    }
+    
+    card_types = ["Visa", "Mastercard", "Amex", "Discover"]
+    countries = ["US", "CA", "UK", "DE", "FR", "AU", "IN", "JP", "BR", "MX"]
+    
+    decline_reasons = [
+        "Insufficient funds", "Card expired", "Invalid CVV",
+        "Card blocked", "Transaction limit exceeded", "Suspected fraud",
+        "Merchant restricted", "Invalid card number", "Card not activated"
+    ]
+    
+    data = []
+    bin_id = 1
+    
+    for issuer, bin_ranges in issuers.items():
+        for bin_start in bin_ranges:
+            for i in range(5):
+                bin_num = bin_start + i
+                record = {
+                    "bin_id": bin_id,
+                    "bin": f"{bin_num:06d}",
+                    "issuer": issuer,
+                    "card_type": random.choice(card_types),
+                    "country": random.choice(countries),
+                    "is_commercial": random.choice([True, False]),
+                    "is_prepaid": random.choice([True, False]),
+                    "decline_rate": round(random.uniform(0.01, 0.15), 3),
+                    "avg_transaction": round(random.uniform(10, 500), 2),
+                    "top_decline_reason": random.choice(decline_reasons)
+                }
+                data.append(record)
+                bin_id += 1
+    
+    return pd.DataFrame(data)
+
+df = generate_bin_data()
+df.to_csv("data/bin_data.csv", index=False)
+print(f"✅ Generated {len(df)} BIN records")
+print("📁 Saved to data/bin_data.csv")
+</file>
+
+<file path="backend/global_count.py">
+import os
+import time
+import requests
+import json
+from dotenv import load_dotenv
+
+# ─────────────────────────────
+# Setup
+# ─────────────────────────────
+load_dotenv()
+API_KEY = os.getenv("OCM_API_KEY")
+
+if not API_KEY:
+    print("❌ API key not found")
+    exit()
+
+print("✅ API key loaded\n")
+
+BASE_URL = "https://api.openchargemap.io/v3"
+MAX_RESULTS = 100000   # large request (best practical approach)
+
+
+# ─────────────────────────────
+# Get countries
+# ─────────────────────────────
+def get_country_list():
+    url = f"{BASE_URL}/referencedata/?key={API_KEY}"
+    res = requests.get(url)
+
+    if res.status_code != 200:
+        print("❌ Failed to fetch countries")
+        return []
+
+    data = res.json()
+    return data.get("Countries", [])
+
+
+# ─────────────────────────────
+# Get count per country (NO pagination)
+# ─────────────────────────────
+def get_count_for_country(iso):
+    url = f"{BASE_URL}/poi/"
+    params = {
+        "output": "json",
+        "countrycode": iso,
+        "maxresults": MAX_RESULTS,
+        "compact": True,
+        "verbose": False,
+        "key": API_KEY
+    }
+
+    try:
+        res = requests.get(url, params=params, timeout=60)
+
+        if res.status_code != 200:
+            print(f"⚠️ Failed for {iso}")
+            return 0, False
+
+        data = res.json()
+
+        if not isinstance(data, list):
+            return 0, False
+
+        count = len(data)
+
+        # 🔥 truncation detection
+        truncated = count == MAX_RESULTS
+
+        return count, truncated
+
+    except Exception as e:
+        print(f"Error for {iso}: {e}")
+        return 0, False
+
+
+# ─────────────────────────────
+# Main
+# ─────────────────────────────
+def main():
+    countries = get_country_list()
+
+    print(f"🌍 Found {len(countries)} regions\n")
+
+    total = 0
+    results = []
+    truncated_list = []
+
+    for i, c in enumerate(countries):
+        name = c.get("Title", "Unknown")
+        iso = c.get("ISOCode", "")
+
+        print(f"{i+1:03d}. Fetching {name} ({iso})...")
+
+        count, truncated = get_count_for_country(iso)
+
+        total += count
+
+        if truncated:
+            truncated_list.append(name)
+
+        print(f"     → {count}{' ⚠️ TRUNCATED' if truncated else ''}")
+
+        results.append({
+            "country": name,
+            "iso": iso,
+            "count": count,
+            "truncated": truncated
+        })
+
+        time.sleep(0.3)
+
+    # ─────────────────────────────
+    # Save results
+    # ─────────────────────────────
+    os.makedirs("data", exist_ok=True)
+
+    with open("data/country_counts.json", "w", encoding="utf-8") as f:
+        json.dump({
+            "total": total,
+            "countries": results,
+            "truncated_countries": truncated_list
+        }, f, indent=2)
+
+    print("\n────────────────────────────")
+    print(f"🌍 Estimated Total Stations: {total}")
+    print(f"⚠️ Possibly truncated countries: {len(truncated_list)}")
+
+    if truncated_list:
+        print("Examples:", truncated_list[:10])
+
+    print("💾 Saved → data/country_counts.json")
+    print("✅ Done")
+
+
+# ─────────────────────────────
+# Run
+# ─────────────────────────────
+if __name__ == "__main__":
+    main()
+</file>
+
+<file path="backend/main.py">
+from fastapi import FastAPI, Query
+from fastapi.middleware.cors import CORSMiddleware
+import pandas as pd
+import os
+
+app = FastAPI(title="BIN Intelligence API", version="1.0")
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_methods=["*"],
+    allow_headers=["*"],
+    allow_credentials=True,
+)
+
+DATA_PATH = "data/bin_data.csv"
+
+def load_data():
+    try:
+        return pd.read_csv(DATA_PATH)
+    except Exception as e:
+        print(f"Error loading data: {e}")
+        return pd.DataFrame()
+
+@app.get("/api/health")
+def health():
+    df = load_data()
+    return {"status": "healthy", "bins_loaded": len(df)}
+
+@app.get("/api/bin/lookup")
+def lookup_bin(bin: str = Query(..., min_length=6, max_length=6)):
+    df = load_data()
+    if df.empty:
+        return {"error": "No data loaded"}
+    
+    result = df[df["bin"].astype(str) == bin]
+    if result.empty:
+        return {"message": "BIN not found", "bin": bin}
+    
+    return result.iloc[0].to_dict()
+
+@app.get("/api/bin/stats")
+def get_stats():
+    df = load_data()
+    if df.empty:
+        return {"total": 0, "issuers": 0, "countries": 0}
+    
+    return {
+        "total": len(df),
+        "issuers": df["issuer"].nunique(),
+        "countries": df["country"].nunique(),
+        "avg_decline_rate": round(df["decline_rate"].mean(), 3)
+    }
+
+@app.get("/api/bin/issuers")
+def get_issuers():
+    df = load_data()
+    if df.empty:
+        return []
+    return df.groupby("issuer").size().reset_index(name="count").to_dict("records")
+</file>
+
+<file path="backend/requirements.txt">
+fastapi==0.115.6
+uvicorn==0.34.0
+pandas==2.2.3
+python-multipart==0.0.20
+</file>
+
+<file path="frontend/app/globals.css">
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+</file>
+
+<file path="frontend/app/layout.tsx">
+import type { Metadata } from "next";
+import { Geist, Geist_Mono } from "next/font/google";
+import "./globals.css";
+
+const geistSans = Geist({
+  variable: "--font-geist-sans",
+  subsets: ["latin"],
+});
+
+const geistMono = Geist_Mono({
+  variable: "--font-geist-mono",
+  subsets: ["latin"],
+});
+
+export const metadata: Metadata = {
+  title: "Create Next App",
+  description: "Generated by create next app",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html
+      lang="en"
+      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+    >
+      <body className="min-h-full flex flex-col">{children}</body>
+    </html>
+  );
+}
+</file>
+
+<file path="frontend/app/page.tsx">
+"use client";
+
+import { useState, useEffect } from "react";
+import { Info, X, Search, ChevronRight, CreditCard, Download, FileDown } from "lucide-react";
+
+const API = "http://localhost:8001";
+
+export default function Home() {
+  const [stats, setStats] = useState<any>(null);
+  const [loading, setLoading] = useState(true);
+  const [panelOpen, setPanelOpen] = useState(false);
+  const [selectedItem, setSelectedItem] = useState<any>(null);
+  const [binInput, setBinInput] = useState("");
+  const [result, setResult] = useState<any>(null);
+  const [error, setError] = useState("");
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [searchHistory, setSearchHistory] = useState<string[]>([]);
+
+  useEffect(() => {
+    fetch(`${API}/api/bin/stats`)
+      .then(res => res.json())
+      .then(data => {
+        setStats(data);
+        setLoading(false);
+      })
+      .catch(() => setLoading(false));
+  }, []);
+
+  const handleItemClick = (item: any) => {
+    setSelectedItem(item);
+    setPanelOpen(true);
+  };
+
+  const lookupBIN = async () => {
+    if (!binInput || binInput.length < 6) {
+      setError("Please enter at least 6 digits");
+      return;
+    }
+    setError("");
+    try {
+      const res = await fetch(`${API}/api/bin/lookup?bin=${binInput.substring(0, 6)}`);
+      const data = await res.json();
+      if (data.error) {
+        setError(data.error);
+        setResult(null);
+      } else {
+        setResult(data);
+        setSearchHistory(prev => [binInput, ...prev.filter(b => b !== binInput)].slice(0, 5));
+        setError("");
+      }
+    } catch {
+      setError("Failed to fetch");
+    }
+  };
+
+  // ========== CSV EXPORT FUNCTIONS ==========
+
+  // 1. Export current BIN result as CSV
+  const exportBINResult = () => {
+    if (!result) return;
+    const headers = Object.keys(result).join(',');
+    const values = Object.values(result).join(',');
+    const csv = `${headers}\n${values}`;
+    downloadCSV(csv, `bin_${result.bin}.csv`);
+  };
+
+  // 2. Export sample data (mock data)
+  const exportSampleData = () => {
+    const sampleData = [
+      ['bin', 'issuer', 'card_type', 'country', 'decline_rate', 'top_decline_reason'],
+      ['414700', 'Chase', 'Visa', 'US', '0.05', 'Insufficient funds'],
+      ['410000', 'Bank of America', 'Mastercard', 'CA', '0.03', 'Card expired'],
+      ['411800', 'Wells Fargo', 'Visa', 'US', '0.07', 'Transaction limit exceeded'],
+      ['412800', 'Citibank', 'Mastercard', 'UK', '0.02', 'Invalid CVV'],
+      ['340000', 'American Express', 'Amex', 'US', '0.04', 'Suspected fraud'],
+      ['414720', 'Chase', 'Visa', 'US', '0.06', 'Insufficient funds'],
+      ['410020', 'Bank of America', 'Mastercard', 'MX', '0.03', 'Card expired'],
+      ['411880', 'Wells Fargo', 'Visa', 'US', '0.08', 'Transaction limit exceeded'],
+      ['412880', 'Citibank', 'Mastercard', 'UK', '0.02', 'Invalid CVV'],
+      ['341000', 'American Express', 'Amex', 'US', '0.05', 'Suspected fraud'],
+    ];
+    const csv = sampleData.map(row => row.join(',')).join('\n');
+    downloadCSV(csv, 'sample_bin_data.csv');
+  };
+
+  // 3. Export all stats as CSV
+  const exportStats = () => {
+    if (!stats) return;
+    const headers = ['Metric', 'Value'];
+    const rows = [
+      ['Total BINs', stats.total],
+      ['Issuers', stats.issuers],
+      ['Countries', stats.countries],
+      ['Avg Decline Rate', (stats.avg_decline_rate * 100).toFixed(1) + '%']
+    ];
+    const csv = [headers.join(','), ...rows.map(r => r.join(','))].join('\n');
+    downloadCSV(csv, 'bin_stats.csv');
+  };
+
+  // Helper: Download CSV
+  const downloadCSV = (csv: string, filename: string) => {
+    const blob = new Blob([csv], { type: 'text/csv' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  };
+
+  const getDescription = (label: string, value: any) => {
+    const descriptions: Record<string, string> = {
+      "Total BINs": `There are currently ${value} unique Bank Identification Numbers (BINs) tracked in the system. This represents the total number of card issuer prefixes available for lookup.`,
+      "Issuers": `The system tracks ${value} active card issuers. This includes major banks and financial institutions that issue payment cards.`,
+      "Countries": `Cards are issued across ${value} different countries. This shows the global reach of the card ecosystem.`,
+      "Avg Decline Rate": `The average transaction decline rate is ${value}. This indicates the percentage of transactions that are declined across all issuers.`,
+    };
+    return descriptions[label] || `Detailed information about ${label}.`;
+  };
+
+  if (loading) {
+    return (
+      <div className="min-h-screen bg-[#030712] flex items-center justify-center">
+        <div className="text-[#38BDF8] text-xl animate-pulse">Loading Card BIN Intelligence...</div>
+      </div>
+    );
+  }
+
+  const kpiData = [
+    { label: "Total BINs", value: stats.total, icon: "💳" },
+    { label: "Issuers", value: stats.issuers, icon: "🏦" },
+    { label: "Countries", value: stats.countries, icon: "🌍" },
+    { label: "Avg Decline Rate", value: (stats.avg_decline_rate * 100).toFixed(1) + "%", icon: "📉" },
+  ];
+
+  return (
+    <div className="min-h-screen bg-[#030712] text-white">
+      {/* HEADER */}
+      <header className="fixed top-0 left-0 right-0 z-50 bg-[#030712]/90 backdrop-blur-xl border-b border-[#38BDF8]/10 px-6 py-4">
+        <div className="max-w-7xl mx-auto flex justify-between items-center">
+          <div className="flex items-center gap-3">
+            <div className="w-8 h-8 rounded-lg bg-[#38BDF8]/20 flex items-center justify-center">
+              <CreditCard className="w-4 h-4 text-[#38BDF8]" />
+            </div>
+            <div>
+              <h1 className="text-lg font-semibold">
+                <span className="text-[#38BDF8]">Infocreon Internship</span>
+                <span className="text-gray-400 mx-2">|</span>
+                <span className="text-white">Card BIN Intelligence</span>
+              </h1>
+              <p className="text-[10px] text-gray-500">Real-time card issuer insights</p>
+            </div>
+          </div>
+          <div className="flex items-center gap-3">
+            {/* CSV Export Dropdown */}
+            <div className="relative group">
+              <button
+                className="text-gray-400 hover:text-white hover:bg-[#38BDF8]/10 rounded-lg px-3 py-2 flex items-center gap-2 transition-all duration-300 text-sm"
+              >
+                <Download className="w-4 h-4" />
+                <span className="hidden sm:inline">Export</span>
+              </button>
+              <div className="absolute right-0 mt-2 w-48 bg-[#0B1117] border border-[#1F2937] rounded-xl shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                <div className="p-2 space-y-1">
+                  <button
+                    onClick={exportStats}
+                    className="w-full text-left px-3 py-2 text-sm text-slate-300 hover:text-white hover:bg-[#38BDF8]/10 rounded-lg transition-all"
+                  >
+                    📊 Export Stats
+                  </button>
+                  <button
+                    onClick={exportSampleData}
+                    className="w-full text-left px-3 py-2 text-sm text-slate-300 hover:text-white hover:bg-[#38BDF8]/10 rounded-lg transition-all"
+                  >
+                    📋 Export Sample Data
+                  </button>
+                  {result && (
+                    <button
+                      onClick={exportBINResult}
+                      className="w-full text-left px-3 py-2 text-sm text-slate-300 hover:text-white hover:bg-[#38BDF8]/10 rounded-lg transition-all"
+                    >
+                      💳 Export Current BIN
+                    </button>
+                  )}
+                </div>
+              </div>
+            </div>
+            <button
+              className="text-gray-400 hover:text-white hover:bg-[#38BDF8]/10 rounded-full h-10 w-10 flex items-center justify-center transition-all duration-300"
+              onClick={() => setIsModalOpen(true)}
+            >
+              <Info className="w-5 h-5" />
+            </button>
+          </div>
+        </div>
+      </header>
+
+      {/* MODAL */}
+      {isModalOpen && (
+        <>
+          <div className="fixed inset-0 bg-black/70 z-50 backdrop-blur-sm" onClick={() => setIsModalOpen(false)} />
+          <div className="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-50 bg-[#0B1117] border border-[#38BDF8]/30 rounded-2xl p-8 max-w-md w-full mx-4 shadow-2xl">
+            <div className="flex justify-between items-center mb-6">
+              <h2 className="text-2xl font-bold text-[#38BDF8]">👤 Developer Signature</h2>
+              <button onClick={() => setIsModalOpen(false)} className="text-gray-400 hover:text-white">
+                <X className="w-5 h-5" />
+              </button>
+            </div>
+            <div className="space-y-4">
+              <div className="flex justify-between items-center border-b border-gray-700/50 pb-3">
+                <span className="text-gray-400 text-sm">Architect</span>
+                <span className="text-white font-medium">Sneha</span>
+              </div>
+              <div className="flex justify-between items-center border-b border-gray-700/50 pb-3">
+                <span className="text-gray-400 text-sm">Batch</span>
+                <span className="text-white font-medium">Batch 5 Interns</span>
+              </div>
+              <div className="flex justify-between items-center border-b border-gray-700/50 pb-3">
+                <span className="text-gray-400 text-sm">PoC ID</span>
+                <span className="text-white font-medium">8</span>
+              </div>
+              <div className="flex justify-between items-center border-b border-gray-700/50 pb-3">
+                <span className="text-gray-400 text-sm">GitHub</span>
+                <span className="text-white font-medium">Sneha-2104</span>
+              </div>
+              <div className="flex justify-between items-center">
+                <span className="text-gray-400 text-sm">Stack</span>
+                <span className="text-white font-medium text-right">Next.js, FastAPI,<br />Tailwind CSS</span>
+              </div>
+            </div>
+            <div className="mt-6 pt-4 border-t border-gray-700/50 text-center">
+              <p className="text-xs text-gray-500">© 2026 Infocreon Internship</p>
+            </div>
+          </div>
+        </>
+      )}
+
+      {/* MAIN CONTENT */}
+      <div className="pt-28 p-6 max-w-7xl mx-auto">
+        {/* Hero Section */}
+        <div className="mb-8">
+          <h1 className="text-4xl font-bold bg-gradient-to-r from-[#38BDF8] to-[#818CF8] bg-clip-text text-transparent">
+            🔍 BIN INTELLIGENCE
+          </h1>
+          <p className="text-slate-400 mt-1">Card BIN Lookup & Analytics Platform</p>
+        </div>
+
+        {/* KPI CARDS */}
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
+          {kpiData.map((kpi) => (
+            <div 
+              key={kpi.label}
+              className="group bg-[#0B1117] border border-[#1F2937] rounded-xl p-5 cursor-pointer hover:border-[#38BDF8]/50 hover:shadow-lg hover:shadow-[#38BDF8]/10 transition-all duration-300"
+              onClick={() => handleItemClick({ 
+                label: kpi.label, 
+                value: kpi.value,
+                description: getDescription(kpi.label, kpi.value),
+                icon: kpi.icon
+              })}
+            >
+              <div className="flex items-center justify-between mb-2">
+                <span className="text-2xl">{kpi.icon}</span>
+                <ChevronRight className="w-4 h-4 text-gray-600 group-hover:text-[#38BDF8] transition-colors" />
+              </div>
+              <p className="text-2xl font-bold text-white">{kpi.value}</p>
+              <p className="text-xs text-slate-500 mt-1">{kpi.label}</p>
+            </div>
+          ))}
+        </div>
+
+        {/* SEARCH SECTION */}
+        <div className="bg-[#0B1117] border border-[#1F2937] rounded-xl p-5 mb-6">
+          <div className="flex items-center gap-2 mb-3">
+            <Search className="w-4 h-4 text-[#38BDF8]" />
+            <p className="text-sm text-slate-400">BIN Lookup</p>
+          </div>
+          <div className="flex gap-3">
+            <input
+              type="text"
+              placeholder="Enter 6-digit BIN (e.g., 414700)"
+              className="flex-1 bg-[#030712] border border-[#1F2937] rounded-lg px-4 py-3 text-white focus:border-[#38BDF8]/50 outline-none transition-all font-mono"
+              value={binInput}
+              onChange={(e) => setBinInput(e.target.value.replace(/\D/g, ""))}
+              onKeyDown={(e) => e.key === "Enter" && lookupBIN()}
+            />
+            <button
+              className="bg-[#38BDF8] text-[#030712] px-8 py-3 rounded-lg font-semibold hover:bg-[#38BDF8]/80 transition-all"
+              onClick={lookupBIN}
+            >
+              Lookup
+            </button>
+          </div>
+          {error && <p className="text-red-400 text-sm mt-3">{error}</p>}
+        </div>
+
+        {/* RESULT CARD */}
+        {result && (
+          <div className="bg-[#0B1117] border border-[#38BDF8]/30 rounded-xl p-6 mb-6">
+            <div className="flex items-center justify-between mb-4">
+              <p className="text-xs text-[#38BDF8] font-mono">// BIN RESULT</p>
+              <div className="flex items-center gap-3">
+                <span className="text-xs text-green-400">✓ Found</span>
+                <button
+                  onClick={exportBINResult}
+                  className="text-xs text-slate-400 hover:text-[#38BDF8] flex items-center gap-1 transition-all"
+                >
+                  <FileDown className="w-3 h-3" /> Export CSV
+                </button>
+              </div>
+            </div>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+              <div>
+                <p className="text-[10px] text-slate-500">BIN</p>
+                <p className="font-mono text-xl font-bold text-[#38BDF8]">{result.bin}</p>
+              </div>
+              <div>
+                <p className="text-[10px] text-slate-500">Issuer</p>
+                <p className="font-bold text-white text-lg">{result.issuer}</p>
+              </div>
+              <div>
+                <p className="text-[10px] text-slate-500">Card Type</p>
+                <p className="text-white text-lg">{result.card_type}</p>
+              </div>
+              <div>
+                <p className="text-[10px] text-slate-500">Country</p>
+                <p className="text-white text-lg">{result.country || "N/A"}</p>
+              </div>
+            </div>
+            {result.decline_rate !== undefined && (
+              <div className="mt-4 pt-4 border-t border-[#1F2937]">
+                <p className="text-xs text-slate-500">Decline Rate</p>
+                <p className="text-white">{(result.decline_rate * 100).toFixed(1)}%</p>
+              </div>
+            )}
+          </div>
+        )}
+
+        {/* SEARCH HISTORY */}
+        {searchHistory.length > 0 && (
+          <div className="bg-[#0B1117] border border-[#1F2937] rounded-xl p-4 mb-6">
+            <p className="text-xs text-slate-500 mb-2">Recent Searches</p>
+            <div className="flex flex-wrap gap-2">
+              {searchHistory.map((bin, i) => (
+                <button
+                  key={i}
+                  onClick={() => {
+                    setBinInput(bin);
+                    setTimeout(lookupBIN, 100);
+                  }}
+                  className="px-3 py-1 bg-[#030712] border border-[#1F2937] rounded-lg text-sm text-slate-400 hover:text-[#38BDF8] hover:border-[#38BDF8]/30 transition-all"
+                >
+                  {bin}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* SAMPLE DATA DOWNLOAD BUTTON */}
+        <div className="bg-[#0B1117] border border-[#1F2937] rounded-xl p-4 mb-6">
+          <div className="flex items-center justify-between">
+            <div>
+              <p className="text-sm text-slate-400">📋 Sample Data</p>
+              <p className="text-xs text-slate-500">Download sample BIN data as CSV</p>
+            </div>
+            <button
+              onClick={exportSampleData}
+              className="bg-[#38BDF8]/10 border border-[#38BDF8]/30 text-[#38BDF8] px-4 py-2 rounded-lg hover:bg-[#38BDF8]/20 transition-all flex items-center gap-2 text-sm"
+            >
+              <Download className="w-4 h-4" /> Download CSV
+            </button>
+          </div>
+        </div>
+
+        {/* FOOTER */}
+        <div className="text-center text-xs text-slate-600 border-t border-[#1F2937] pt-4">
+          PoC 8 · Card BIN Intelligence · Infocreon Internship
+        </div>
+      </div>
+
+      {/* SLIDE-OVER PANEL */}
+      {panelOpen && (
+        <>
+          <div 
+            className="fixed inset-0 bg-black/60 z-40 backdrop-blur-sm"
+            onClick={() => setPanelOpen(false)}
+          />
+          <div className="fixed top-0 right-0 h-full w-96 bg-[#0B1117] border-l border-[#38BDF8]/20 z-50 p-6 transform transition-transform duration-300 ease-out shadow-2xl overflow-y-auto">
+            <div className="flex justify-between items-center mb-6">
+              <div className="flex items-center gap-3">
+                <span className="text-3xl">{selectedItem?.icon || "📊"}</span>
+                <h2 className="text-xl font-bold text-white">{selectedItem?.label}</h2>
+              </div>
+              <button 
+                className="text-gray-400 hover:text-white hover:bg-[#38BDF8]/10 rounded-full p-2 transition-all"
+                onClick={() => setPanelOpen(false)}
+              >
+                <X className="w-5 h-5" />
+              </button>
+            </div>
+
+            <div className="space-y-4">
+              {/* Value Display */}
+              <div className="bg-[#030712] rounded-xl p-5 border border-[#1F2937]">
+                <p className="text-xs text-slate-500 mb-2">Value</p>
+                <p className="text-3xl font-bold text-[#38BDF8]">
+                  {typeof selectedItem?.value === "object" 
+                    ? JSON.stringify(selectedItem.value, null, 2)
+                    : selectedItem?.value}
+                </p>
+              </div>
+
+              {/* Description */}
+              <div className="bg-[#030712] rounded-xl p-5 border border-[#1F2937]">
+                <p className="text-xs text-slate-500 mb-2">Insight</p>
+                <p className="text-sm text-slate-300 leading-relaxed">
+                  {selectedItem?.description || getDescription(selectedItem?.label, selectedItem?.value)}
+                </p>
+              </div>
+            </div>
+
+            {/* Close Button */}
+            <div className="mt-6">
+              <button
+                className="w-full bg-[#38BDF8]/10 border border-[#38BDF8]/30 text-[#38BDF8] py-3 rounded-xl hover:bg-[#38BDF8]/20 transition-all font-medium"
+                onClick={() => setPanelOpen(false)}
+              >
+                Close
+              </button>
+            </div>
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+</file>
+
+<file path="frontend/public/file.svg">
+<svg fill="none" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M14.5 13.5V5.41a1 1 0 0 0-.3-.7L9.8.29A1 1 0 0 0 9.08 0H1.5v13.5A2.5 2.5 0 0 0 4 16h8a2.5 2.5 0 0 0 2.5-2.5m-1.5 0v-7H8v-5H3v12a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1M9.5 5V2.12L12.38 5zM5.13 5h-.62v1.25h2.12V5zm-.62 3h7.12v1.25H4.5zm.62 3h-.62v1.25h7.12V11z" clip-rule="evenodd" fill="#666" fill-rule="evenodd"/></svg>
+</file>
+
+<file path="frontend/public/globe.svg">
+<svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><g clip-path="url(#a)"><path fill-rule="evenodd" clip-rule="evenodd" d="M10.27 14.1a6.5 6.5 0 0 0 3.67-3.45q-1.24.21-2.7.34-.31 1.83-.97 3.1M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m.48-1.52a7 7 0 0 1-.96 0H7.5a4 4 0 0 1-.84-1.32q-.38-.89-.63-2.08a40 40 0 0 0 3.92 0q-.25 1.2-.63 2.08a4 4 0 0 1-.84 1.31zm2.94-4.76q1.66-.15 2.95-.43a7 7 0 0 0 0-2.58q-1.3-.27-2.95-.43a18 18 0 0 1 0 3.44m-1.27-3.54a17 17 0 0 1 0 3.64 39 39 0 0 1-4.3 0 17 17 0 0 1 0-3.64 39 39 0 0 1 4.3 0m1.1-1.17q1.45.13 2.69.34a6.5 6.5 0 0 0-3.67-3.44q.65 1.26.98 3.1M8.48 1.5l.01.02q.41.37.84 1.31.38.89.63 2.08a40 40 0 0 0-3.92 0q.25-1.2.63-2.08a4 4 0 0 1 .85-1.32 7 7 0 0 1 .96 0m-2.75.4a6.5 6.5 0 0 0-3.67 3.44 29 29 0 0 1 2.7-.34q.31-1.83.97-3.1M4.58 6.28q-1.66.16-2.95.43a7 7 0 0 0 0 2.58q1.3.27 2.95.43a18 18 0 0 1 0-3.44m.17 4.71q-1.45-.12-2.69-.34a6.5 6.5 0 0 0 3.67 3.44q-.65-1.27-.98-3.1" fill="#666"/></g><defs><clipPath id="a"><path fill="#fff" d="M0 0h16v16H0z"/></clipPath></defs></svg>
+</file>
+
+<file path="frontend/public/next.svg">
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 394 80"><path fill="#000" d="M262 0h68.5v12.7h-27.2v66.6h-13.6V12.7H262V0ZM149 0v12.7H94v20.4h44.3v12.6H94v21h55v12.6H80.5V0h68.7zm34.3 0h-17.8l63.8 79.4h17.9l-32-39.7 32-39.6h-17.9l-23 28.6-23-28.6zm18.3 56.7-9-11-27.1 33.7h17.8l18.3-22.7z"/><path fill="#000" d="M81 79.3 17 0H0v79.3h13.6V17l50.2 62.3H81Zm252.6-.4c-1 0-1.8-.4-2.5-1s-1.1-1.6-1.1-2.6.3-1.8 1-2.5 1.6-1 2.6-1 1.8.3 2.5 1a3.4 3.4 0 0 1 .6 4.3 3.7 3.7 0 0 1-3 1.8zm23.2-33.5h6v23.3c0 2.1-.4 4-1.3 5.5a9.1 9.1 0 0 1-3.8 3.5c-1.6.8-3.5 1.3-5.7 1.3-2 0-3.7-.4-5.3-1s-2.8-1.8-3.7-3.2c-.9-1.3-1.4-3-1.4-5h6c.1.8.3 1.6.7 2.2s1 1.2 1.6 1.5c.7.4 1.5.5 2.4.5 1 0 1.8-.2 2.4-.6a4 4 0 0 0 1.6-1.8c.3-.8.5-1.8.5-3V45.5zm30.9 9.1a4.4 4.4 0 0 0-2-3.3 7.5 7.5 0 0 0-4.3-1.1c-1.3 0-2.4.2-3.3.5-.9.4-1.6 1-2 1.6a3.5 3.5 0 0 0-.3 4c.3.5.7.9 1.3 1.2l1.8 1 2 .5 3.2.8c1.3.3 2.5.7 3.7 1.2a13 13 0 0 1 3.2 1.8 8.1 8.1 0 0 1 3 6.5c0 2-.5 3.7-1.5 5.1a10 10 0 0 1-4.4 3.5c-1.8.8-4.1 1.2-6.8 1.2-2.6 0-4.9-.4-6.8-1.2-2-.8-3.4-2-4.5-3.5a10 10 0 0 1-1.7-5.6h6a5 5 0 0 0 3.5 4.6c1 .4 2.2.6 3.4.6 1.3 0 2.5-.2 3.5-.6 1-.4 1.8-1 2.4-1.7a4 4 0 0 0 .8-2.4c0-.9-.2-1.6-.7-2.2a11 11 0 0 0-2.1-1.4l-3.2-1-3.8-1c-2.8-.7-5-1.7-6.6-3.2a7.2 7.2 0 0 1-2.4-5.7 8 8 0 0 1 1.7-5 10 10 0 0 1 4.3-3.5c2-.8 4-1.2 6.4-1.2 2.3 0 4.4.4 6.2 1.2 1.8.8 3.2 2 4.3 3.4 1 1.4 1.5 3 1.5 5h-5.8z"/></svg>
+</file>
+
+<file path="frontend/public/vercel.svg">
+<svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1155 1000"><path d="m577.3 0 577.4 1000H0z" fill="#fff"/></svg>
+</file>
+
+<file path="frontend/public/window.svg">
+<svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill-rule="evenodd" clip-rule="evenodd" d="M1.5 2.5h13v10a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1zM0 1h16v11.5a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 0 12.5zm3.75 4.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5M7 4.75a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m1.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5" fill="#666"/></svg>
+</file>
+
+<file path="frontend/.gitignore">
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+</file>
+
+<file path="frontend/AGENTS.md">
+<!-- BEGIN:nextjs-agent-rules -->
+# This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
+<!-- END:nextjs-agent-rules -->
+</file>
+
+<file path="frontend/CLAUDE.md">
+@AGENTS.md
+</file>
+
+<file path="frontend/Dockerfile">
+# Place this file at: frontend/Dockerfile
+# Note: this app calls the backend at a hardcoded http://localhost:8001 in the code,
+# so no build-time args are needed. The backend container must publish port 8001.
+
+FROM node:20-alpine
+WORKDIR /app
+
+COPY package*.json ./
+RUN npm install
+
+COPY . .
+RUN npm run build
+
+EXPOSE 3000
+CMD ["npm", "start"]
+</file>
+
+<file path="frontend/eslint.config.mjs">
+import { defineConfig, globalIgnores } from "eslint/config";
+import nextVitals from "eslint-config-next/core-web-vitals";
+import nextTs from "eslint-config-next/typescript";
+
+const eslintConfig = defineConfig([
+  ...nextVitals,
+  ...nextTs,
+  // Override default ignores of eslint-config-next.
+  globalIgnores([
+    // Default ignores of eslint-config-next:
+    ".next/**",
+    "out/**",
+    "build/**",
+    "next-env.d.ts",
+  ]),
+]);
+
+export default eslintConfig;
+</file>
+
+<file path="frontend/next.config.ts">
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  /* config options here */
+};
+
+export default nextConfig;
+</file>
+
+<file path="frontend/package.json">
+{
+  "name": "frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "lucide-react": "^1.24.0",
+    "next": "16.2.10",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.10",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
+</file>
+
+<file path="frontend/postcss.config.mjs">
+const config = {
+  plugins: {
+    "@tailwindcss/postcss": {},
+  },
+};
+
+export default config;
+</file>
+
+<file path="frontend/README.md">
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+## Getting Started
+
+First, run the development server:
+
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+
+## Learn More
+
+To learn more about Next.js, take a look at the following resources:
+
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+</file>
+
+<file path="frontend/tsconfig.json">
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": ["./*"]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "**/*.mts"
+  ],
+  "exclude": ["node_modules"]
+}
+</file>
+
+<file path="screenshots/.gitkeep">
+
+</file>
+
+<file path="AI_USAGE_SUMMARY.md">
+\# AI Usage Summary — POC-08 Card BIN Intelligence Dashboard
+
+
+
+\## AI Tools Used
+
+\- \*\*Gemini\*\* - Primary AI assistant for code generation and debugging
+
+\- \*\*Repomix\*\* - For project context generation
+
+
+
+\## How AI Was Used
+
+
+
+\### 1. Project Setup
+
+\- Generated folder structure
+
+\- Created initial `main.py` and `page.tsx` templates
+
+
+
+\### 2. Data Generation
+
+\- Assisted with synthetic BIN data generator
+
+\- Helped structure CSV data format
+
+
+
+\### 3. Debugging
+
+\- Resolved `"BIN not found"` error (data type mismatch)
+
+\- Fixed `.env.local` configuration
+
+\- Guided through server connection issues
+
+
+
+\### 4. Documentation
+
+\- Generated UAT\_CHECKLIST.md and VAR\_REPORT.md
+
+\- Created Architecture Summary
+
+
+
+\## Key Learnings
+
+1\. Always use `df\["bin"].astype(str)` for string comparison
+
+2\. `.env.local` must be in the frontend folder
+
+3\. Always start backend before frontend
+
+4\. Check `http://localhost:8000/api/health` to verify backend is running
+
+
+
+\## Effectiveness Rating
+
+⭐⭐⭐⭐⭐ (Highly Effective)
+</file>
+
+<file path="ARCHITECTURE.md">
+\# Architecture Summary — POC-08 Card BIN Intelligence Dashboard
+
+
+
+\## System Overview
+
+A lightweight intelligence dashboard for BIN/IIN lookup and issuer analytics.
+
+
+
+\## Architecture Diagram
+
+┌─────────────────────────────────────────────────────────────┐
+
+│ USER (Browser) │
+
+└─────────────────────────┬───────────────────────────────────┘
+
+│
+
+▼
+
+┌─────────────────────────────────────────────────────────────┐
+
+│ FRONTEND (Next.js + TypeScript) │
+
+│ - pages/home page with search and display │
+
+│ - Tailwind CSS for styling │
+
+│ - Dark cinematic theme │
+
+└─────────────────────────┬───────────────────────────────────┘
+
+│ HTTP (REST API)
+
+▼
+
+┌─────────────────────────────────────────────────────────────┐
+
+│ BACKEND (FastAPI + Python) │
+
+│ - /api/bin/lookup - BIN search endpoint │
+
+│ - /api/bin/stats - Statistics endpoint │
+
+│ - /api/bin/issuers - Issuers list endpoint │
+
+│ - /api/health - Health check │
+
+└─────────────────────────┬───────────────────────────────────┘
+
+│
+
+▼
+
+┌─────────────────────────────────────────────────────────────┐
+
+│ DATA LAYER (CSV) │
+
+│ - Synthetic BIN dataset (185 records) │
+
+│ - Stored in data/bin\_data.csv │
+
+└─────────────────────────────────────────────────────────────┘
+
+
+
+text
+
+
+
+\## Tech Stack
+
+
+
+| Layer | Technology |
+
+|-------|------------|
+
+| Frontend | Next.js 16.2.1, TypeScript, Tailwind CSS |
+
+| Backend | FastAPI, Python 3.14.6 |
+
+| Data | Pandas, CSV |
+
+| Tools | Uvicorn, Git |
+
+
+
+\## Key Features
+
+1\. \*\*BIN Lookup\*\* - Search by 6-digit BIN
+
+2\. \*\*Issuer Segmentation\*\* - View top issuers
+
+3\. \*\*Decline Analytics\*\* - Track decline reasons
+
+4\. \*\*Statistics Dashboard\*\* - Key metrics at a glance
+
+
+
+\## Deployment Notes
+
+\- Backend: `py -3.14 -m uvicorn main:app --reload --port 8000`
+
+\- Frontend: `npm run dev`
+
+\- Access: `http://localhost:3000`
+</file>
+
+<file path="docker-compose.yml">
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: bin-intelligence-backend
+    ports:
+      - "8001:8000"
+    environment:
+      - PYTHONUNBUFFERED=1
+    networks:
+      - app-network
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: bin-intelligence-frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge
+</file>
+
+<file path="main.py">
+from fastapi import FastAPI, Query
+from fastapi.middleware.cors import CORSMiddleware
+import pandas as pd
+import os
+
+app = FastAPI(title="BIN Intelligence API", version="1.0")
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_methods=["*"],
+    allow_headers=["*"],
+    allow_credentials=True,
+)
+
+DATA_PATH = "data/bin_data.csv"
+
+def load_data():
+    try:
+        return pd.read_csv(DATA_PATH)
+    except:
+        return pd.DataFrame()
+
+@app.get("/api/health")
+def health():
+    df = load_data()
+    return {"status": "healthy", "bins_loaded": len(df)}
+
+@app.get("/api/bin/lookup")
+def lookup_bin(bin: str = Query(..., min_length=6, max_length=6)):
+    df = load_data()
+    if df.empty:
+        return {"error": "No data loaded"}
+    
+    result = df[df["bin"].astype(str) == bin]
+    if result.empty:
+        return {"message": "BIN not found", "bin": bin}
+    
+    return result.iloc[0].to_dict()
+
+@app.get("/api/bin/stats")
+def get_stats():
+    df = load_data()
+    if df.empty:
+        return {"total": 0, "issuers": 0, "countries": 0}
+    
+    return {
+        "total": len(df),
+        "issuers": df["issuer"].nunique(),
+        "countries": df["country"].nunique(),
+        "avg_decline_rate": round(df["decline_rate"].mean(), 3)
+    }
+
+@app.get("/api/bin/issuers")
+def get_issuers():
+    df = load_data()
+    if df.empty:
+        return []
+    return df.groupby("issuer").size().reset_index(name="count").to_dict("records")
+
+@app.get("/api/bin/decline-reasons")
+def get_decline_reasons():
+    df = load_data()
+    if df.empty:
+        return []
+    return df.groupby("top_decline_reason").size().reset_index(name="count").to_dict("records")
+</file>
+
+<file path="UAT_CHECKLIST.md">
+\# UAT\_CHECKLIST.md — User Acceptance Testing
+
+
+
+\## POC-08: Card BIN Intelligence Dashboard
+
+
+
+\### 1. Core Functionality
+
+| Test Case | Expected Result | Status |
+
+|-----------|-----------------|--------|
+
+| BIN Lookup - Valid BIN | Returns issuer details | ✅ PASS |
+
+| BIN Lookup - Invalid BIN | Shows "BIN not found" | ✅ PASS |
+
+| BIN Lookup - Empty input | Shows error message | ✅ PASS |
+
+| BIN Lookup - Less than 6 digits | Shows error message | ✅ PASS |
+
+
+
+\### 2. UI \& Interaction
+
+| Test Case | Expected Result | Status |
+
+|-----------|-----------------|--------|
+
+| Stats display | Shows Total BINs, Issuers, Countries, Avg Decline | ✅ PASS |
+
+| Enter key | Triggers search | ✅ PASS |
+
+| Loading state | Shows "Searching..." during API call | ✅ PASS |
+
+| Result display | Shows BIN, Issuer, Card Type, Country, Decline Rate, Top Decline Reason | ✅ PASS |
+
+
+
+\### 3. Error Handling
+
+| Test Case | Expected Result | Status |
+
+|-----------|-----------------|--------|
+
+| Invalid BIN | "BIN not found" message | ✅ PASS |
+
+| No input | "Please enter at least 6 digits" | ✅ PASS |
+
+| Backend down | "Failed to fetch data" | ✅ PASS |
+
+
+
+\### 4. Data Correctness
+
+| Test Case | Expected Result | Status |
+
+|-----------|-----------------|--------|
+
+| BIN 414700 | Returns Chase | ✅ PASS |
+
+| BIN 410000 | Returns Bank of America | ✅ PASS |
+
+| BIN 340000 | Returns American Express | ✅ PASS |
+
+| BIN 601100 | Returns Discover | ✅ PASS |
+
+
+
+\### 5. User Workflow
+
+| Test Case | Expected Result | Status |
+
+|-----------|-----------------|--------|
+
+| Open dashboard | Shows stats and search bar | ✅ PASS |
+
+| Enter BIN | Shows result | ✅ PASS |
+
+| Clear and retry | New search works | ✅ PASS |
+
+
+
+\## UAT Status: ✅ PASSED
+
+\*Tested on: 2026-06-28\*
+</file>
+
+<file path="VAR_REPORT.md">
+\# VAR\_REPORT.md — Visualization Audit Review
+
+
+
+\## POC-08: Card BIN Intelligence Dashboard
+
+
+
+\### 1. Interface Consistency
+
+\- ✅ Dark theme consistent across all pages
+
+\- ✅ Monospace font used uniformly
+
+\- ✅ Amber/gold accent color (#F59E0B) applied consistently
+
+\- ✅ Cards and containers use same styling patterns
+
+
+
+\### 2. Interaction Quality
+
+\- ✅ Search button provides visual feedback on hover
+
+\- ✅ Loading state shown during API calls
+
+\- ✅ Enter key works for search
+
+\- ✅ Results displayed in clean card layout
+
+
+
+\### 3. Visual Identity
+
+\- ✅ Cinematic dark background (#050508)
+
+\- ✅ Professional dashboard feel
+
+\- ✅ Clear visual hierarchy (stats → search → results)
+
+\- ✅ Developer signature included
+
+
+
+\### 4. Readability
+
+\- ✅ Stats cards clearly display key metrics
+
+\- ✅ Results organized in 2-column grid
+
+\- ✅ Labels are clear and descriptive
+
+\- ✅ Good contrast between text and background
+
+
+
+\### 5. Dashboard Storytelling
+
+\- ✅ Stats tell the story at a glance
+
+\- ✅ Search results provide detailed insights
+
+\- ✅ Contextual labels explain each data point
+
+
+
+\### 6. Responsive Behavior
+
+\- ✅ Works on desktop screens
+
+\- ✅ Grid layout adapts to content
+
+
+
+\### 7. Professional Presentation
+
+\- ✅ Clean, uncluttered layout
+
+\- ✅ Consistent spacing and alignment
+
+\- ✅ Professional typography choices
+
+
+
+\## VAR Status: ✅ PASSED
+
+\*Reviewed on: 2026-06-28\*
+</file>
+
+</files>
